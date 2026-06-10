@@ -1,0 +1,16 @@
+package com.example.mimo_coffee.utils;
+
+public interface ErrorCode {
+  
+  String CODE_ERROR_EMPTY_REQUIRED = "0001";
+  String CODE_ERROR_DATA_INVALID = "0002";
+  String CODE_ERROR_DATA_UNSUPPORTED = "0003";
+  String CODE_ERROR_PARSE_JSON = "0004";
+
+  String CODE_ERROR_DATA_CONFLICT = "0007";
+  String CODE_ERROR_DATABASE_ERROR = "0008";
+  String CODE_ERROR_DATA_NOT_FOUND = "0009";
+  String CODE_ERROR_FORBIDDEN = "0011";
+  String CODE_ERROR_INTERNAL_SERVER = "0012";
+  String CODE_ERROR_DATA_DUPLICATE = "0013";
+}
