@@ -1,4 +1,4 @@
-package com.example.mimo_coffee.dtos.userDto;
+package com.example.mimo_coffee.dtos.tokenDto;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 
